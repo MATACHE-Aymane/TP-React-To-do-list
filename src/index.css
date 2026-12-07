@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@plugin "daisyui" { themes : light --default, synthwave;};
+
+.todo-container {
+    width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+}
+.card {
+    width: 100%;
+    margin-top: 15px;
+    border-radius: 12px;
+    background-color: white;
+}
+
+/* Contenu de la Card */
+.card-body {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+}
+
+/* Texte de la tâche */
+.card-body span {
+    font-size: 16px;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+}
+
+/* Bouton supprimer */
+.btn-square {
+    flex-shrink: 0;
+}
