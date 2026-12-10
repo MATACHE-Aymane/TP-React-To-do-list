@@ -17,8 +17,9 @@ function ToDoListe() {
     return (
         <>
             <div className="todo-container">
+                <div className="input">
                 <input type="text" placeholder="Ajouter une tache..." className="input" value={input} onChange={(e) => setInput(e.target.value)} />
-                <button className="btn btn-outline btn-primary" onClick={addTask}>Primary</button>
+                <button className="btn btn-outline btn-primary" onClick={addTask}>Ajouter</button></div>
                 {task.map((t) => (<div className="card bg-base-100 w-96 h-[50px] shadow-sm mx auto">
                     <div className="card-body">
                         <div className="card-actions justify-end">

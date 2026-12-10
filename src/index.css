@@ -1,11 +1,22 @@
 @import "tailwindcss";
-@plugin "daisyui" { themes : light --default, synthwave;};
 
+@plugin "daisyui" {
+    themes: light --default, synthwave;
+}
+
+;
+.input{
+    display: flex;
+    flex-direction: row;
+}
 .todo-container {
     width: 400px;
     margin: 40px auto;
     padding: 20px;
+    display: flex;
+    flex-direction: column;
 }
+
 .card {
     width: 100%;
     margin-top: 15px;
@@ -15,11 +26,11 @@
 
 /* Contenu de la Card */
 .card-body {
-    display: flex;
-    flex-direction: row;
     align-items: center;
     justify-content: space-between;
     padding: 15px;
+    display: flex;
+    flex-direction: row;
 }
 
 /* Texte de la tâche */
