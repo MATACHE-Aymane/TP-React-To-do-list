@@ -1,16 +1,6 @@
-# React + Vite
+# Todolist
+## 📸 Captures d'écran
+<img width="703" height="335" alt="10" src="https://github.com/user-attachments/assets/b9d2101c-a826-4898-a484-bde9367d8662" /><br>
+<img width="700" height="338" alt="11" src="https://github.com/user-attachments/assets/d6cb4e2f-c91a-4ad2-a236-e7d6a3db7867" />
+<img width="704" height="383" alt="12" src="https://github.com/user-attachments/assets/22b3a21d-9a09-405f-8d77-e573b515785d" />
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
